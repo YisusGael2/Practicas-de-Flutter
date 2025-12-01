@@ -1,0 +1,21 @@
+{
+    // Use this file to configure the VS Code debugger for Dart CLI apps.
+    // These configurations use "terminal" so stdin is accepted from the integrated terminal.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run holamundo.dart (terminal)",
+            "request": "launch",
+            "type": "dart",
+            "program": "${workspaceFolder}/holamundo.dart",
+            "console": "terminal"
+        },
+        {
+            "name": "Run current file (terminal)",
+            "request": "launch",
+            "type": "dart",
+            "program": "${file}",
+            "console": "terminal"
+        }
+    ]
+}
